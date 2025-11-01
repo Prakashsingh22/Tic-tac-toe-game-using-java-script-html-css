@@ -1,0 +1,62 @@
+/* *{
+    margin: 0;
+    padding: 0;
+} */
+body{
+    background-color: #548687;
+    text-align: center;
+    color:black;
+}
+.container{
+    height: 70vh;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+
+
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap:1.5vmin;
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 5px;
+    border: none;
+    box-shadow: 0 0 1rem rgb(0,0,0,0.3);
+    font-size: 8vmin;
+    color:black;
+    background-color:greenyellow;
+}
+#play-btn{
+    padding: 0.5rem;
+    font-size: 1.5rem;
+    color:white;
+    background-color: black;
+    border-radius: 5px;
+    border: none;
+}
+#reset-btn{
+    padding: 0.5rem;
+    font-size: 1.5rem;
+    color:white;
+    background-color: black;
+    border-radius: 5px;
+    border: none;
+}
+#msg{
+    color:yellow;
+    font-size:5vmin;
+}
+.msg-container{
+    height: 30vmin;
+}
+.hide{
+    display:none;
+}
